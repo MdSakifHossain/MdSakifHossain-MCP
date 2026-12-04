@@ -45,9 +45,11 @@ const ProfileCard = ({ config }) => {
                   <IconBrandGoogleDrive /> Shared Bucket
                 </Button>
               </a>
-              <Button variant={"outline"} disabled>
-                <IconCloudComputing /> Umbrella Cloud
-              </Button>
+              <a href={config?.umbrellaCloudLink} target="_blank">
+                <Button className={"w-full"} variant={"outline"}>
+                  <IconCloudComputing /> Umbrella Cloud
+                </Button>
+              </a>
             </div>
           </div>
         </CardFooter>

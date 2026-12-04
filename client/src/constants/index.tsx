@@ -38,4 +38,6 @@ export const config = {
   ],
   sharedBucketLink:
     "https://drive.google.com/drive/folders/1HDWy7BnqHFzrHAZuyaQNBDyrYFzhWMEv?usp=sharing",
+  umbrellaCloudLink:
+    "https://drive.google.com/drive/folders/1rwa6FJppQSPg_LhYoeK1xzh2HEmGIrS_?usp=sharing",
 }
